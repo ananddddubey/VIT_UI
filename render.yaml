@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: vision-transformer-explorer
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false # Render will prompt the user to safely input this secret during configuration
+      - key: APP_URL
+        sync: false # Optional: used for self-referential links or OAuth setup if needed

@@ -1,0 +1,6 @@
+{
+  "name": "Vision Transformer Studio",
+  "description": "An interactive Vision Transformer (ViT) playground, PyTorch model compiler, and deep learning recruiter QA hub showcasing the project repository by Anand Dubey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
